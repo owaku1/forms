@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Cong Tien Dung Nguyen – Profesionální večerkář / pracovník prodejny. Online životopis." />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>Cong Tien Dung Nguyen — Večerkář / Worker</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="fx fx-noise" aria-hidden="true"></div>
+  <div class="fx fx-spot" aria-hidden="true" id="fxSpot"></div>
+
+  <div class="scrollbar" aria-hidden="true">
+    <div class="scrollbar__bar" id="scrollbarBar"></div>
+  </div>
+
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="Přejít na začátek">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">Cong<span class="brand__dot">.</span>Nguyen</span>
+      </a>
+
+      <nav class="nav" aria-label="Hlavní navigace">
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav__toggleLines" aria-hidden="true"></span>
+          <span class="sr-only">Otevřít menu</span>
+        </button>
+
+        <ul class="nav__menu" id="navMenu">
+          <li><a class="nav__link" href="#about">O mně</a></li>
+          <li><a class="nav__link" href="#skills">Dovednosti</a></li>
+          <li><a class="nav__link" href="#experience">Zkušenosti</a></li>
+          <li><a class="nav__link" href="#docs">Dokumenty</a></li>
+          <li><a class="nav__link nav__link--cta" href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" aria-label="Úvod">
+      <div class="container hero__grid">
+        <div class="hero__left">
+          <div class="pill pill--live reveal">
+            <span class="pill__dot" aria-hidden="true"></span>
+            <span>Moderní • spolehlivý • večerní směny</span>
+          </div>
+
+          <h1 class="hero__title reveal">
+            Cong Tien Dung <span class="hero__titleAccent">Nguyen</span>
+          </h1>
+
+          <p class="hero__subtitle reveal">
+            <span class="mono">Večerkář / pracovník prodejny</span>
+            <span class="sep">|</span>
+            <span class="mono accent">pokladna • doplňování • úklid</span>
+          </p>
+
+          <p class="hero__lead reveal">
+            Hledám práci ve večerce / malé prodejně. Jsem rychlý, pečlivý a zodpovědný – umím udržet pořádek,
+            pracovat s lidmi a zvládnout provoz i v rušných hodinách.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary magnetic" href="#experience">
+              <span>Moje zkušenosti</span>
+              <span class="btn__icon" aria-hidden="true">→</span>
+            </a>
+
+            <a class="btn btn--ghost magnetic" href="#contact">
+              <span>Kontakt</span>
+              <span class="btn__icon" aria-hidden="true">✦</span>
+            </a>
+
+            <a class="btn btn--text" href="#about" aria-label="Posunout na sekci O mně">
+              <span class="btn__chev" aria-hidden="true">⌄</span>
+              Scroll
+            </a>
+          </div>
+
+          <div class="hero__stats reveal" role="list" aria-label="Rychlé info">
+            <div class="stat" role="listitem">
+              <div class="stat__num">100%</div>
+              <div class="stat__label">spolehlivost</div>
+            </div>
+            <div class="stat" role="listitem">
+              <div class="stat__num">+</div>
+              <div class="stat__label">rychlá adaptace</div>
+            </div>
+            <div class="stat" role="listitem">
+              <div class="stat__num">∞</div>
+              <div class="stat__label">energie na směny</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__right reveal" aria-label="Showcase">
+          <div class="showcase" id="showcase" aria-label="Showcase highlightů"></div>
+
+          <div class="glasscard hero__note">
+            <div class="glasscard__row">
+              <span class="badge">Customer-first</span>
+              <span class="badge badge--soft">pořádek</span>
+              <span class="badge badge--soft">tempo</span>
+              <span class="badge badge--soft">zodpovědnost</span>
+            </div>
+            <p class="glasscard__text">
+              Večerka je o detailu: čistota, doplněné zboží, správné ceny, klidná komunikace a přesná práce na pokladně.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">O mně</h2>
+          <p class="section__desc">
+            Jsem pracovitý člověk, co má rád pořádek, systém a férový přístup. V provozu jedu rychle, ale čistě.
+          </p>
+        </header>
+
+        <div class="about__grid">
+          <article class="panel reveal">
+            <h3 class="panel__title">Silný v provozu, klidný v komunikaci</h3>
+            <p class="panel__text">
+              Umím pracovat s lidmi a zvládám i náročnější chvíle. Dávám si pozor na čistotu provozovny,
+              správné doplňování zboží a přesnost na pokladně. Když je potřeba, převezmu iniciativu a věci dotáhnu.
+            </p>
+
+            <div class="about__chips" aria-label="Zaměření">
+              <span class="chip">Pokladna</span>
+              <span class="chip">Doplňování</span>
+              <span class="chip">Úklid</span>
+              <span class="chip">Komunikace</span>
+              <span class="chip">Zodpovědnost</span>
+            </div>
+          </article>
+
+          <aside class="panel panel--alt reveal" aria-label="Proces">
+            <h3 class="panel__title">Jak pracuju (jednoduše a efektivně)</h3>
+
+            <ol class="timeline">
+              <li class="timeline__item">
+                <div class="timeline__dot" aria-hidden="true"></div>
+                <div class="timeline__content">
+                  <div class="timeline__title">Zkontroluju provoz</div>
+                  <div class="timeline__text">Pořádek, ceny, stav zboží, kritická místa.</div>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__dot" aria-hidden="true"></div>
+                <div class="timeline__content">
+                  <div class="timeline__title">Doplním + srovnám</div>
+                  <div class="timeline__text">FIFO, přehlednost regálů, čistota a logika vystavení.</div>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__dot" aria-hidden="true"></div>
+                <div class="timeline__content">
+                  <div class="timeline__title">Pokladna bez chyb</div>
+                  <div class="timeline__text">Přesnost, rychlost, slušná komunikace.</div>
+                </div>
+              </li>
+            </ol>
+
+            <div class="panel__cta">
+              <a class="link" href="#contact">Chceš mě na směnu? → <span class="mono accent">Napiš mi</span></a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Dovednosti</h2>
+          <p class="section__desc">Praktické skills, které se v provozu počítají.</p>
+        </header>
+
+        <div class="skills__grid">
+          <article class="skill reveal">
+            <div class="skill__icon" aria-hidden="true">🧾</div>
+            <h3 class="skill__title">Pokladna & práce s hotovostí</h3>
+            <p class="skill__text">Rychlé odbavení, přesnost, kontrola, zodpovědný přístup k penězům.</p>
+            <div class="meter" role="progressbar" aria-label="Pokladna" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90">
+              <div class="meter__bar" style="--v: 90%"></div>
+            </div>
+            <div class="skill__tags">
+              <span class="tag">přesnost</span>
+              <span class="tag">tempo</span>
+              <span class="tag">zodpovědnost</span>
+            </div>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__icon" aria-hidden="true">📦</div>
+            <h3 class="skill__title">Doplňování zboží & pořádek</h3>
+            <p class="skill__text">Srovnání regálů, kontrola expirací, přehledné vystavení, čistota.</p>
+            <div class="meter" role="progressbar" aria-label="Doplňování" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92">
+              <div class="meter__bar" style="--v: 92%"></div>
+            </div>
+            <div class="skill__tags">
+              <span class="tag">FIFO</span>
+              <span class="tag">expirace</span>
+              <span class="tag">system</span>
+            </div>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__icon" aria-hidden="true">🤝</div>
+            <h3 class="skill__title">Komunikace se zákazníky</h3>
+            <p class="skill__text">Slušně, klidně, profesionálně — i když je nával.</p>
+            <div class="meter" role="progressbar" aria-label="Komunikace" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88">
+              <div class="meter__bar" style="--v: 88%"></div>
+            </div>
+            <div class="skill__tags">
+              <span class="tag">klid</span>
+              <span class="tag">řešení situací</span>
+              <span class="tag">respekt</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Zkušenosti</h2>
+          <p class="section__desc">Nahraď si názvy provozoven a roky (teď jsou to chytré placeholdery).</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__top">
+              <div class="card__title">Pracovník prodejny (večerka)</div>
+              <div class="card__meta mono">směny • pokladna • doplňování</div>
+            </div>
+            <ul class="card__list">
+              <li>Rychlé odbavení zákazníků, práce s hotovostí</li>
+              <li>Doplňování zboží, kontrola expirací, srovnání regálů</li>
+              <li>Udržování čistoty a pořádku v provozovně</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <div class="card__title">Pomoc v provozu</div>
+              <div class="card__meta mono">tým • logistika • pořádek</div>
+            </div>
+            <ul class="card__list">
+              <li>Příjem a vybalení zboží, základní logistika</li>
+              <li>Kontrola cenovek, vystavení zboží, doplňování</li>
+              <li>Komunikace s kolegy, předání směny</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__top">
+              <div class="card__title">Moje standardy</div>
+              <div class="card__meta mono">spolehlivost • čistota • tempo</div>
+            </div>
+            <ul class="card__list">
+              <li>Dochvilnost a stabilní výkon</li>
+              <li>Pořádek na pracovišti (front i zázemí)</li>
+              <li>Minimum chyb díky kontrole a systému práce</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="docs">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Dokumenty & certifikace</h2>
+          <p class="section__desc">Klikni na kartu → otevře se detail (lightbox modal).</p>
+        </header>
+
+        <div class="grid gallery reveal" id="gallery" aria-label="Galerie dokumentů"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Kontakt</h2>
+          <p class="section__desc">
+            Reálně funkční: odešle e-mail přes PHP (SMTP) + uloží zprávu do databáze (MySQL).
+          </p>
+        </header>
+
+        <div class="contact__grid">
+          <div class="panel reveal">
+            <h3 class="panel__title">Rychlá zpráva</h3>
+
+            <form class="form" id="contactForm" novalidate>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Jméno</span>
+                  <input class="field__input" type="text" name="name" autocomplete="name" placeholder="Tvoje jméno" required minlength="2" />
+                </label>
+
+                <label class="field">
+                  <span class="field__label">E-mail</span>
+                  <input class="field__input" type="email" name="email" autocomplete="email" placeholder="tvuj@email.cz" required />
+                </label>
+              </div>
+
+              <label class="field">
+                <span class="field__label">Zpráva</span>
+                <textarea class="field__input field__input--area" name="message" placeholder="Napiš mi, o jakou pozici jde a kde..." required minlength="10"></textarea>
+              </label>
+
+              <!-- Anti-spam honeypot -->
+              <div class="hp" aria-hidden="true">
+                <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+              </div>
+
+              <!-- Anti-spam: čas vyplnění -->
+              <input type="hidden" name="ts" id="formTs" value="" />
+
+              <button class="btn btn--primary btn--wide magnetic" type="submit" id="sendBtn">
+                <span id="sendBtnText">Odeslat</span>
+                <span class="spinner" id="sendSpinner" aria-hidden="true"></span>
+              </button>
+
+              <p class="form__hint mono" id="formHint">
+                Odesláním souhlasíš se zpracováním údajů pouze za účelem kontaktu.
+              </p>
+
+              <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+            </form>
+          </div>
+
+          <aside class="panel panel--alt reveal">
+            <h3 class="panel__title">Preferuju</h3>
+            <ul class="cleanlist">
+              <li><span class="dot"></span> férovou domluvu a jasné směny</li>
+              <li><span class="dot"></span> stabilní tempo bez chaosu</li>
+              <li><span class="dot"></span> čisté a přehledné pracoviště</li>
+            </ul>
+
+            <div class="divider"></div>
+
+            <h3 class="panel__title">Dostupnost</h3>
+            <p class="panel__text">
+              Večerní směny a víkendy podle domluvy. Napiš mi přes formulář – přijde mi to na e-mail.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year"></span> Cong Tien Dung Nguyen</p>
+      <a class="footer__link" href="#top">Nahoru ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Detail dokumentu">
+    <div class="modal__backdrop" data-close="true"></div>
+    <div class="modal__panel" role="document">
+      <button class="modal__close" type="button" data-close="true" aria-label="Zavřít">✕</button>
+      <div class="modal__media" id="modalMedia" aria-label="Náhled"></div>
+      <div class="modal__meta">
+        <div class="modal__title" id="modalTitle"></div>
+        <div class="modal__desc" id="modalDesc"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
